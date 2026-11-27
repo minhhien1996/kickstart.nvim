@@ -892,19 +892,13 @@ do
     -- clangd = {},
     -- gopls = {},
     -- pyright = {},
-    -- tsc = {},
+    tsc = {}, -- JavaScript / TypeScript / Node.js (TypeScript 7 native compiler's built-in LSP, installed via Mason)
     --
     -- Some languages (like rust) have entire language plugins that can be useful:
     --    https://github.com/mrcjkb/rustaceanvim
     --
     -- But for many setups, the LSP (`rust_analyzer`) will work just fine
     -- rust_analyzer = {},
-    --
-    -- Some languages (like typescript) have entire language plugins that can be useful:
-    --    https://github.com/pmizio/typescript-tools.nvim
-    --
-    -- But for many setups, the LSP (`ts_ls`) will work just fine
-    ts_ls = {}, -- JavaScript / TypeScript / Node.js (installs typescript-language-server via Mason)
 
     stylua = {}, -- Used to format Lua code
 
